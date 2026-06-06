@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Four-Language Vocabulary Cards</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="top-bar">
+      <h1 id="mainTitle">Four-Language Vocabulary Cards</h1>
+      <div class="target-control">
+        <select id="targetLanguageSelect" aria-label="Target language">
+          <option value="english">English</option>
+          <option value="japanese" selected>Japanese</option>
+          <option value="french">French</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="showAddBtn">Add word card</button>
+      <button id="showCardBtn">View word cards</button>
+      <button id="todayWordsBtn">Word for today</button>
+      <button id="randomBtn">Show random card</button>
+    </div>
+
+    <section id="homePanel" class="home-panel">
+      <div id="targetSummary" class="target-summary"></div>
+    </section>
+
+    <section id="addPanel" class="panel hidden">
+      <h2 id="addTitle">Add word card</h2>
+      <input id="chinese" placeholder="Chinese" />
+      <input id="english" placeholder="English" />
+      <input id="japanese" placeholder="Japanese" />
+      <input id="french" placeholder="French" />
+      <button id="saveBtn">Save</button>
+      <p id="message"></p>
+    </section>
+
+    <section id="cardPanel" class="panel hidden">
+      <h2 id="cardTitle">View word cards</h2>
+      <div id="wordsList" class="words-list hidden"></div>
+      <div id="editPanel" class="edit-panel hidden" role="dialog" aria-modal="true" aria-labelledby="editTitle">
+        <div class="edit-dialog">
+          <h3 id="editTitle">Modify word card</h3>
+          <input id="editChinese" placeholder="Chinese" />
+          <input id="editEnglish" placeholder="English" />
+          <input id="editJapanese" placeholder="Japanese" />
+          <input id="editFrench" placeholder="French" />
+          <div class="edit-actions">
+            <button id="updateBtn">Update</button>
+            <button id="cancelEditBtn" class="secondary-btn">Cancel</button>
+          </div>
+          <p id="editMessage"></p>
+        </div>
+      </div>
+      <div id="wordCard" class="word-card">Click "Show random card" to start</div>
+      <div id="detailReviewActions" class="detail-review-actions hidden">
+        <button id="detailRememberBtn" class="success-btn">Remember</button>
+        <button id="detailForgetBtn" class="warning-btn">Forget</button>
+        <button id="detailSpeakBtn" type="button" class="audio-btn" aria-label="Speak current word">Speak</button>
+        <button id="detailNextBtn" class="secondary-btn">Next</button>
+      </div>
+      <p id="hint" class="hint">Each card has four sides: Chinese, English, Japanese, and French. Click the card to switch to another language on the same card.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
