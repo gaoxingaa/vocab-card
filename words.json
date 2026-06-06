@@ -1,0 +1,352 @@
+[
+  {
+    "targetLanguage": "japanese",
+    "id": "1779763921588",
+    "chinese": "明信片",
+    "english": "postcard",
+    "japanese": "はがき",
+    "french": "postcard",
+    "createdAt": "2026-05-26T02:52:01.589Z",
+    "review": {
+      "reviewStep": 0,
+      "lastReviewedAt": "2026-06-02T03:01:31.395Z",
+      "nextReviewAt": "2026-06-01T16:00:00.000Z"
+    }
+  },
+  {
+    "targetLanguage": "japanese",
+    "id": "1779763988552",
+    "chinese": "邮票",
+    "english": "stamp",
+    "japanese": "きって",
+    "french": "stamp",
+    "createdAt": "2026-05-26T02:53:08.552Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-05-31T04:15:24.585Z",
+      "nextReviewAt": "2026-06-02T16:00:00.000Z"
+    }
+  },
+  {
+    "targetLanguage": "japanese",
+    "id": "1779764082860",
+    "chinese": "抽屉",
+    "english": "drawer",
+    "japanese": "引（ひ）き出（だ）し",
+    "french": "drawer",
+    "createdAt": "2026-05-26T02:54:42.860Z",
+    "review": {
+      "reviewStep": 3,
+      "lastReviewedAt": "2026-05-31T04:14:23.283Z",
+      "nextReviewAt": "2026-06-06T16:00:00.000Z"
+    }
+  },
+  {
+    "targetLanguage": "japanese",
+    "id": "1779764265825",
+    "chinese": "车库",
+    "english": "garage",
+    "japanese": "ガレージ",
+    "french": "garage",
+    "createdAt": "2026-05-26T02:57:45.825Z",
+    "review": {
+      "reviewStep": 3,
+      "lastReviewedAt": "2026-05-31T04:17:19.894Z",
+      "nextReviewAt": "2026-06-06T16:00:00.000Z"
+    }
+  },
+  {
+    "targetLanguage": "japanese",
+    "id": "1779764342889",
+    "chinese": "炸物",
+    "english": "deep-frying food",
+    "japanese": "唐揚（からあ）げ",
+    "french": "deep-frying food",
+    "createdAt": "2026-05-26T02:59:02.889Z",
+    "review": {
+      "reviewStep": 4,
+      "lastReviewedAt": "2026-06-02T03:01:03.850Z",
+      "nextReviewAt": "2026-06-15T16:00:00.000Z"
+    }
+  },
+  {
+    "targetLanguage": "japanese",
+    "id": "1779764433710",
+    "chinese": "土豆炖肉",
+    "english": "meat and potato stew​",
+    "japanese": "肉じゃが",
+    "french": "meat and potato stew​",
+    "createdAt": "2026-05-26T03:00:33.710Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-05-31T04:18:03.387Z",
+      "nextReviewAt": "2026-06-02T16:00:00.000Z"
+    }
+  },
+  {
+    "targetLanguage": "japanese",
+    "id": "1779764575974",
+    "chinese": "另外的",
+    "english": "another",
+    "japanese": "ほか",
+    "french": "another place",
+    "createdAt": "2026-05-26T03:02:55.974Z",
+    "review": {
+      "reviewStep": 3,
+      "lastReviewedAt": "2026-05-31T04:16:42.263Z",
+      "nextReviewAt": "2026-06-06T16:00:00.000Z"
+    }
+  },
+  {
+    "targetLanguage": "japanese",
+    "id": "1779764635687",
+    "chinese": "总体",
+    "english": "generally",
+    "japanese": "だいたい",
+    "french": "generally",
+    "createdAt": "2026-05-26T03:03:55.687Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-06-02T03:01:44.473Z",
+      "nextReviewAt": "2026-06-04T16:00:00.000Z"
+    }
+  },
+  {
+    "targetLanguage": "japanese",
+    "id": "1779764720394",
+    "chinese": "盘",
+    "english": "plate",
+    "japanese": "さら",
+    "french": "plate",
+    "createdAt": "2026-05-26T03:05:20.394Z",
+    "review": {
+      "reviewStep": 3,
+      "lastReviewedAt": "2026-05-31T04:18:24.652Z",
+      "nextReviewAt": "2026-06-06T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779853595637",
+    "chinese": "船运",
+    "english": "sea mail",
+    "japanese": "船便 ふなびん",
+    "french": "sea mail",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-27T03:46:35.637Z",
+    "review": {
+      "reviewStep": 0,
+      "lastReviewedAt": "2026-05-27T14:12:39.138Z",
+      "nextReviewAt": "2026-05-26T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779853719894",
+    "chinese": "文件",
+    "english": "document; papers",
+    "japanese": "書類 しょるい",
+    "french": "document; papers",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-27T03:48:39.894Z",
+    "review": {
+      "reviewStep": 0,
+      "lastReviewedAt": "2026-06-02T03:01:26.481Z",
+      "nextReviewAt": "2026-06-01T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779853896852",
+    "chinese": "原稿",
+    "english": "manuscript; copy; draft; notes; contribution",
+    "japanese": "原稿 げんこう",
+    "french": "manuscript; copy; draft; notes; contribution",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-27T03:51:36.852Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-05-31T04:15:11.913Z",
+      "nextReviewAt": "2026-06-02T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779853953954",
+    "chinese": "报道",
+    "english": "article; news story; report; account",
+    "japanese": "記事 きじ",
+    "french": "article; news story; report; account",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-27T03:52:33.955Z",
+    "review": {
+      "reviewStep": 0,
+      "lastReviewedAt": "2026-06-02T03:01:27.969Z",
+      "nextReviewAt": "2026-06-01T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779854017112",
+    "chinese": "角落",
+    "english": "corner; edge",
+    "japanese": "角 かど",
+    "french": "corner; edge",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-27T03:53:37.112Z",
+    "review": {
+      "reviewStep": 0,
+      "lastReviewedAt": "2026-06-02T03:01:29.669Z",
+      "nextReviewAt": "2026-06-01T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779854162195",
+    "chinese": "通过",
+    "english": "to go by; to go past; to go along; to travel along;",
+    "japanese": "通る",
+    "french": "とおる 通ります 通って",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-27T03:56:02.195Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-05-31T04:16:35.291Z",
+      "nextReviewAt": "2026-06-02T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779854408772",
+    "chinese": "快点",
+    "english": "to hurry; to rush; to hasten; to make something happen sooner",
+    "japanese": "急ぐ",
+    "french": "いそぐ 急ぎます 急いで",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-27T04:00:08.772Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-05-31T04:14:36.738Z",
+      "nextReviewAt": "2026-06-02T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779854501883",
+    "chinese": "飞",
+    "english": "to fly; to soar​",
+    "japanese": "飛ぶ",
+    "french": "とぶ  とびます 飛んで",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-27T04:01:41.883Z",
+    "review": {
+      "reviewStep": 0,
+      "lastReviewedAt": "2026-05-31T04:15:42.568Z",
+      "nextReviewAt": "2026-05-30T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779854665932",
+    "chinese": "离开",
+    "english": "to leave; to exit; to go out; to come out; to get out",
+    "japanese": "出る",
+    "french": "でる でます 出て",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-27T04:04:25.932Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-05-31T04:16:57.179Z",
+      "nextReviewAt": "2026-06-02T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779855002956",
+    "chinese": "展示",
+    "english": "to show; to display",
+    "japanese": "見せる",
+    "french": "みせる 見せて",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-27T04:10:02.956Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-05-31T04:17:51.929Z",
+      "nextReviewAt": "2026-06-02T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779866569806",
+    "chinese": "助词",
+    "english": "auxiliary",
+    "japanese": "助詞 じょし",
+    "french": "offering or providing help, auxiliary verb do/does/did",
+    "targetLanguage": "english",
+    "createdAt": "2026-05-27T07:22:49.806Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-05-31T04:19:16.472Z",
+      "nextReviewAt": "2026-06-02T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779889559498",
+    "chinese": "矩阵",
+    "english": "matrix",
+    "japanese": "マトリックス",
+    "french": "matrice",
+    "targetLanguage": "english",
+    "createdAt": "2026-05-27T13:45:59.498Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-05-31T04:19:05.841Z",
+      "nextReviewAt": "2026-06-02T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779949062982",
+    "chinese": "热",
+    "english": "heat",
+    "japanese": "熱",
+    "french": "ねつ",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-28T06:17:42.982Z",
+    "review": {
+      "reviewStep": 0,
+      "lastReviewedAt": "2026-06-02T03:00:58.642Z",
+      "nextReviewAt": "2026-06-01T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779949113522",
+    "chinese": "洗澡",
+    "english": "bath",
+    "japanese": "お風呂",
+    "french": "おふろ",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-28T06:18:33.522Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-06-02T03:01:33.687Z",
+      "nextReviewAt": "2026-06-04T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779949298618",
+    "chinese": "开会",
+    "english": "meeting; briefing session;",
+    "japanese": "打ち合わせ",
+    "french": "うちあわせ",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-28T06:21:38.618Z",
+    "review": {
+      "reviewStep": 2,
+      "lastReviewedAt": "2026-06-02T03:00:37.848Z",
+      "nextReviewAt": "2026-06-04T16:00:00.000Z"
+    }
+  },
+  {
+    "id": "1779949447134",
+    "chinese": "没关系",
+    "english": "no problem; it doesn't matter",
+    "japanese": "かまません",
+    "french": "no problem; it doesn't matter",
+    "targetLanguage": "japanese",
+    "createdAt": "2026-05-28T06:24:07.134Z",
+    "review": {
+      "reviewStep": 1,
+      "lastReviewedAt": "2026-06-02T03:00:43.208Z",
+      "nextReviewAt": "2026-06-02T16:00:00.000Z"
+    }
+  }
+]

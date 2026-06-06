@@ -1,0 +1,12 @@
+{
+  "name": "vocab-card-site",
+  "version": "1.0.0",
+  "description": "A simple four-language vocabulary card website with local JSON file storage.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3"
+  }
+}
